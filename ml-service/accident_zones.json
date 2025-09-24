@@ -1,0 +1,66 @@
+[
+  {
+    "lat": 12.891102981567382,
+    "lng": 77.56459096272786,
+    "wardName": "other",
+    "riskLevel": "high",
+    "riskScore": 0.8442307692307691,
+    "primaryAlarmType": "UFCW",
+    "alertRadius": 400,
+    "totalAlerts": 130,
+    "avgSpeed": 16.5,
+    "peakHours": [
+      2
+    ],
+    "alarmTypeCounts": {
+      "UFCW": 79,
+      "PCW": 24,
+      "FCW": 16,
+      "HMW": 11
+    }
+  },
+  {
+    "lat": 12.971672604514149,
+    "lng": 77.72306629481942,
+    "wardName": "other",
+    "riskLevel": "high",
+    "riskScore": 0.7860054484915749,
+    "primaryAlarmType": "UFCW",
+    "alertRadius": 400,
+    "totalAlerts": 9911,
+    "avgSpeed": 23.181818181818183,
+    "peakHours": [
+      2
+    ],
+    "alarmTypeCounts": {
+      "UFCW": 3166,
+      "Overspeed": 1979,
+      "HMW": 1769,
+      "FCW": 1617,
+      "PCW": 1290,
+      "LDWL": 66,
+      "LDWR": 24
+    }
+  },
+  {
+    "lat": 12.877812930515834,
+    "lng": 77.54481942313058,
+    "wardName": "other",
+    "riskLevel": "high",
+    "riskScore": 0.7640096618357487,
+    "primaryAlarmType": "Overspeed",
+    "alertRadius": 400,
+    "totalAlerts": 207,
+    "avgSpeed": 22.29951690821256,
+    "peakHours": [
+      9
+    ],
+    "alarmTypeCounts": {
+      "Overspeed": 102,
+      "UFCW": 65,
+      "HMW": 15,
+      "PCW": 13,
+      "FCW": 12
+    }
+  }
+]

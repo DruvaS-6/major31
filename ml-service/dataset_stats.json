@@ -1,0 +1,31 @@
+{
+  "total_alerts": 207617,
+  "total_zones": 3,
+  "alarm_type_distribution": {
+    "UFCW": 82425,
+    "HMW": 36143,
+    "FCW": 35000,
+    "Overspeed": 27440,
+    "PCW": 24003,
+    "LDWL": 1412,
+    "LDWR": 1194
+  },
+  "risk_distribution": {
+    "high": 141428,
+    "medium": 63583,
+    "low": 2606
+  },
+  "top_wards": {
+    "other": 112048,
+    "Kadugodi": 17321,
+    "Hagadur": 16623,
+    "Hudi": 13076,
+    "Dodda Nekkundi": 11361,
+    "Bellanduru": 10449,
+    "Garudachar Playa": 6340,
+    "Varthuru": 4270,
+    "Other": 3929,
+    "HAL Airport": 2361
+  },
+  "processing_date": "2025-09-24T21:51:42.936715"
+}
